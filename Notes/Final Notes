@@ -1,0 +1,101 @@
+33% will be from multiple choice
+    25 Questions
+66% from code reading WRITING 
+    2-3 Questions with multiple parts
+
+Emphasis is on SQL and databases, not python
+The test is designed so that the average student would need 100 minutes
+
+The final is comprehensive meaning all content discussed during the semester is fair game
+Questions about Tkinter and Matplotlib could be part but not where most points will reside
+Topics:
+    Text data files
+        Why might you read and write them using python and not use a database or spreadsheet
+        Quick and easy
+        only doing it once
+    Spreadsheets
+        Why might you use a spreadsheet instead of a text file or a database
+        Many requests for processing data can be done in Spreadsheets
+            Average and standard deviation of some data
+        Where does it not work
+            Joining of tables
+                VLookup is not as powerful as join in SQL
+    Databases themselves
+        Theoretical Foundation
+            Relational Algebra
+                Algebra is a (collection of values) and function that operate on those values
+                Relations is just related values. First Name, Last Name, SSN, ....
+                Relation ~ Table ~ Spreadsheet that enforces types
+            Engineering design aspect
+                Key is a single column or collection of columns that uniquely identify the rest of the record/row
+                    Candidate key is any key that is possible
+                    Primary key is the key that was chosen for this particular table/relation 
+                    Frequently it is an auto increment integer (internal)
+                        --- Otherwise it tends to be a GUUID (Generated Unique Identifier) (external)
+                    Foreign keys are keys into another table from the current table
+                - First normal form
+                    Single value per cell
+                - Second normal form
+                    First normal form
+                    A primary key indicates the rest of the records
+                        SSN -> First, Last, Address ....
+
+                - Third normal form
+                    No other "smaller" table is in this table
+                    Its about the key and nothing but the key
+                - Other normal forms but most people do no worry about it in most cases
+            Meta data functions
+                Data from the data
+                create table <table name> (<col name> type, ......)
+                        types
+                            int, text, float, timestamp, serial (auto increment)
+        CRUD
+            Fundamental activities people want to do with a cloud based dataset
+            create -> insert
+                Know how to write examples
+                    insert into <table> (column names, ....) vvalues (value, value value .....);
+                    - No where clauses on insert
+                    + You can use a select query inside of an insert query
+            retrieve -> select
+                select * from <table> where <some condition is true>
+                joining tables often happens in selects
+                    - use the <table1> join <table2> on <idTable1>=<idTable2>
+                        for performance
+            update -> update
+                Update <table> set <col>=<value>, <col>=<value>... where <some condition is true>
+            delete -> delete
+                Delete from <table> where <some condition is true>
+                    Delete should always have a where clause
+        SQL
+            This is the "natural language computing" from the 1960's
+                I don't have to write Red-Black Tree code or hash tables, record storage on disk.
+            But it is the english language version of relational algebra
+        Tkinter
+            It allows you to write GUI's in python
+                You have to write code to make the interface
+            Python use of Lambda
+        Matplotlib
+            It allows you to create graphs and charts
+                scatter plots and histograms
+        Psycopg2
+            specific sql driver for postgres
+        PSQL 
+            - user
+            - Database
+            - host (machine)
+            - password
+            psycopg2 needs this information as well
+        A backend_tkagg can dashboard easy fair game happens I join key language machine name of part query read scatter
+        table uniquely value want xlabel ylabel z   
+        
+
+        /
+       /
+      /
+     /
+    /
+   /
+  /
+ /
+/
+    
